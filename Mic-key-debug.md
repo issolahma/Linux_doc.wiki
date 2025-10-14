@@ -19,6 +19,16 @@ Live key print: `sudo showkey -k`
   B: PROP=0
   B: EV=21
   B: SW=10
+-----
+  I: Bus=0010 Vendor=001f Product=0001 Version=0100
+  N: Name="PC Speaker"
+  P: Phys=isa0061/input0
+  S: Sysfs=/devices/platform/pcspkr/input/input9
+  U: Uniq=
+  H: Handlers=kbd event8 
+  B: PROP=0
+  B: EV=40001
+  B: SND=6
 ```
 
 ### PATH
